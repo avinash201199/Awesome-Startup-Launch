@@ -252,6 +252,7 @@ There are hundreds of AI directories, and many have moved to paid listings. Thes
 | [Toolify](https://www.toolify.ai) | AI tools directory and rankings. | Free + Paid |
 | [TopAI.tools](https://topai.tools) | Discover the best AI tools. | Free + Paid |
 | [Altern](https://altern.ai) | Directory for AI tools, models and resources. | Free + Paid |
+| [BotsTest](https://botstest.com/) | Robotics and embodied AI directory with a [reviewed submission form](https://botstest.com/submit/). | Free + Paid |
 | [OpenTools](https://opentools.ai) | AI tools directory with GPT-powered search. | Free + Paid |
 | [AI Collection](https://www.thataicollection.com) | Curated collection of AI tools. | Free |
 | [All Things AI](https://allthingsai.com) | Curated resource of AI tools. | Free + Paid |
