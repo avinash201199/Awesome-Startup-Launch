@@ -474,6 +474,7 @@ Prepare these once and reuse them on every platform:
 - [ ] A tracking sheet: platform, date submitted, status, live URL, traffic, signups
 - [ ] A dedicated email address for submissions (directories send a lot of newsletters)
 - [ ] Your startup listed on [StartupsMap](https://startupsmap.co.in/add-startup?utm_source=github&utm_medium=awesome-list) (free, takes 2 minutes)
+- [LaunchFilter](https://launchfilter.com) - Audited database of 845 startup directories (363 verified no-badge sites) with Ahrefs DR, dofollow status, and a stateless MCP server.
 
 ## Launch Strategy
 
