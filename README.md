@@ -277,6 +277,7 @@ There are hundreds of AI directories, and many have moved to paid listings. Thes
 | [Dynamite AI](https://www.dynamite-ai.com) | Free AI tools directory. | Free |
 | [Free AI Tool](https://freeaitool.ai) | Directory of free AI tools. | Free + Paid |
 | [ClaudePro.directory](https://claudepro.directory) | MCP servers, agents and resources for Claude users. | Free |
+| [Stepthrough](https://learn.ynteractive.com/content/ai-tools) | Free AI tools directory with hands-on lessons. | Free |
 
 ## AI Agent Directories
 
