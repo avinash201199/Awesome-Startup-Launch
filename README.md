@@ -143,6 +143,7 @@ The highest-impact places to launch. Prepare well before launching on these.
 | [Best of Web](https://www.bestofweb.site) | Startup and founder directory with a dofollow backlink. | Free + Paid |
 | [Makerlist](https://makerlist.io) | Directory of tools and startups. | Free + Paid |
 | [Uno Directory](https://uno.directory) | Curated directory of tools across categories. | Free + Paid |
+| [CodeTrendy](https://codetrendy.com/submit) | Directory of new startups, dev tools and online products; the free listing needs a homepage badge and a 30+ day wait. | Free + Paid |
 | [Webspot](https://webspot.app) | Discover the best websites on the internet. | Free + Paid |
 | [Dofollow.Tools](https://dofollow.tools) | Tool directory offering dofollow backlinks. | Free + Paid |
 | [Postmake](https://postmake.io/submit) | Directory of tools and resources for makers. | Free |
