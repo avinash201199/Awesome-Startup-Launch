@@ -110,6 +110,7 @@ The highest-impact places to launch. Prepare well before launching on these.
 | [LaunchIgniter](https://launchigniter.com/submit) | Launch platform for new products. | Free + Paid |
 | [Launched](https://launched.io/SubmitStartup) | Simple startup launch listing. | Free |
 | [Website Hunt](https://www.websitehunt.co) | Discover and upvote new websites. | Free |
+| [SwipeToLaunch](https://swipetolaunch.com) | Vote on new startups and apps by swiping right or left, with a weekly leaderboard. Free with a homepage badge. | Free + Paid |
 | [Deeplaunch](https://deeplaunch.io) | Directory and launchpad for online tools and resources. | Free + Paid |
 
 ## Startup Directories
