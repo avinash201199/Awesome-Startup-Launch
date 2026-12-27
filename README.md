@@ -385,6 +385,7 @@ Pitch your story. Coverage is not guaranteed, but submission is free.
 | [Tech in Asia](https://www.techinasia.com) | Asian startup database and news. | Free |
 | [BuiltInChicago](https://www.builtinchicago.org/send-us-tip) | Chicago tech news tips. | Free |
 | [AI Sites Net](https://ai-sites.net) | Chinese AI tools directory. | Free + Paid |
+| [Zindua Hub](https://zinduahub.ke) | Curated product launchpad and maker showcase for Kenyan and East African software startups and indie developers. | Free |
 
 ## India-Focused
 
