@@ -111,6 +111,7 @@ The highest-impact places to launch. Prepare well before launching on these.
 | [Launched](https://launched.io/SubmitStartup) | Simple startup launch listing. | Free |
 | [Website Hunt](https://www.websitehunt.co) | Discover and upvote new websites. | Free |
 | [Deeplaunch](https://deeplaunch.io) | Directory and launchpad for online tools and resources. | Free + Paid |
+| [RankInPublic](https://rankinpublic.xyz/agents) | Curated SaaS directory & weekly tournament launchpad (DR 55) with keyless Agent API (`/api/agent/submit`, `/llms.txt`) and free dofollow via badge/social mention. | Free + Paid |
 
 ## Startup Directories
 
