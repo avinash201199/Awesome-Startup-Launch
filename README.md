@@ -210,6 +210,7 @@ Slower to set up, but these are what buyers check during purchasing decisions. R
 |---|---|---|
 | [AlternativeTo](https://alternativeto.net) | Largest crowd-sourced "alternative to X" database. | Free |
 | [Alternative.me](https://alternative.me) | Software alternatives directory. | Free |
+| [Altworthy](https://altworthy.com/submit) | List your software as an alternative to a Big Tech app. Ownership is checked before publication. | Free + Paid |
 | [Slant](https://www.slant.co) | Community answers to "what is the best X for Y". | Free |
 | [Startup Alternatives](https://www.startupalternatives.com) | Alternatives to popular startup tools. | Free + Paid |
 | [StackShare](https://stackshare.io) | Share your tech stack and list your tool. | Free |
