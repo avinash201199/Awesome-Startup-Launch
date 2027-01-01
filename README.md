@@ -459,6 +459,7 @@ Similar lists worth checking. This repo builds on their work.
 - [LaunchDB](https://www.producthunt.com/products/launchdb) - Searchable database of directories, subreddits and communities.
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs for startups (50% off at https://feedvote.app/startups).
 
 ## Launch Checklist
 
