@@ -181,6 +181,7 @@ The highest-impact places to launch. Prepare well before launching on these.
 | [Remote Tools](https://remote.tools) | SaaS tools for remote work. | Free |
 | [PlatformsDirectory](https://www.platformsdirectory.com) | Business software and platforms directory. | Free + Paid |
 | [TapRefer](https://www.taprefer.com) | Directory of affiliate programs; list yours. | Free + Paid |
+| [AffiliList](https://www.affililist.com/submit) | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs | Paid ($39 one-time) |
 | [Marketing Tools List](https://marketingtoolslist.com) | Curated list of marketing tools. | Free + Paid |
 | [Direct2App](https://www.direct2app.com) | SaaS and AI tools for business. | Free + Paid |
 
