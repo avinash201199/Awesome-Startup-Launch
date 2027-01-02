@@ -183,6 +183,7 @@ The highest-impact places to launch. Prepare well before launching on these.
 | [TapRefer](https://www.taprefer.com) | Directory of affiliate programs; list yours. | Free + Paid |
 | [Marketing Tools List](https://marketingtoolslist.com) | Curated list of marketing tools. | Free + Paid |
 | [Direct2App](https://www.direct2app.com) | SaaS and AI tools for business. | Free + Paid |
+| [SponsorRadar](https://www.sponsorradar.io) | Free ($0) podcast and newsletter media-kit directory with 5,000+ indexed shows and 0%-commission direct sponsor booking | Free |
 
 ## Software Review Sites (B2B)
 
