@@ -453,6 +453,7 @@ Read each subreddit's rules before posting. Many require karma or only allow sel
 Similar lists worth checking. This repo builds on their work.
 
 - [PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup) - The original list, compiled from an "Ask HN" thread.
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with free verified vendor claims and launch listings.
 - [awesome-saas-directories](https://github.com/mahseema/awesome-saas-directories) - SaaS directories and launch platforms.
 - [ai-directories](https://github.com/best-of-ai/ai-directories) - The most complete list of AI tool directories.
 - [Awesome Directories](https://awesome-directories.com) - 300+ directories with domain rating and dofollow filters.
